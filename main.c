@@ -6,5 +6,6 @@ int main() {
   while(i<=n)
     {s=s+i;
     i++;}
+  printf("%d",s);
   return 0;
 }
