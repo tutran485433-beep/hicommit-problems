@@ -13,7 +13,7 @@ int main() {
       maxday=29;
     else
       maxday=28;
-  if((m>=1 && m<=12) && (d>=1 && d<=maxday))
+  if(d>=1 && d<=maxday)
     printf("VALID");
   else 
     printf("INVALID");
