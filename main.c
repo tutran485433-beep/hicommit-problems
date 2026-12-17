@@ -7,7 +7,7 @@ int main() {
     s=1;
   else
   {
-    for(i=1;i<n;i++)
+    for(i=1;i<=n;i++)
       {m=m*i;
       s=s+m;
       }
