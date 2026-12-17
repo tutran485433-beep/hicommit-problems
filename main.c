@@ -8,7 +8,7 @@ int main() {
     printf("FAIL_ATTENDANCE");
   else if(gpa<4)
     printf("FAIL_SUBJECT");
-  if(abs<3 && gpa>4)
+  if(abs=<3 && gpa>=4)
   {
     if(gpa>=8 && min>=7)
       printf("EXCELLENT");
