@@ -6,7 +6,7 @@ int main() {
   scanf("%f %f %d", &gpa, &min, &abs);
   if(abs>3)
     printf("FAIL_ATTENDANCE");
-  else if(gpa<4)
+  else if(min<4)
     printf("FAIL_SUBJECT");
   else
   {
