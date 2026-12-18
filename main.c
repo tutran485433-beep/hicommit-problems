@@ -2,12 +2,13 @@
 
 int main() {
   int n,i;
+  int t;
   scanf("%d",&n);
   if(n<2)
     printf("NO");
   else
   {
-    int t=0;
+    t=0;
     for(i=2;i<n;i++)
       {
         if(n%i==0)
@@ -19,7 +20,7 @@ int main() {
   }
   if(t==1)
     printf("NO");
-  else
+  else if(t==0)
     printf("YES");
   return 0;
 }
