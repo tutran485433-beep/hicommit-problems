@@ -7,7 +7,7 @@ int main() {
     {
       t=n%10;
       s+=t;
-      n=n//10;
+      n=n/10;
     }
   printf("%d",s);
   return 0;
