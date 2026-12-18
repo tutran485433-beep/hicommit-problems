@@ -10,7 +10,7 @@ int main() {
     for(i=2;i<n;i++)
       {
         if(n&i==0)
-          t=1
+          t=1;
         else
           t=0;
       }
