@@ -9,7 +9,7 @@ int main() {
     scanf("%d",&a[i]);
   for(k=0;k<n;k++)
     {
-      if(a[k>0)
+      if(a[k]>0)
         duong++;
       else if(a[k]<0)
         am++;
