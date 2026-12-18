@@ -10,10 +10,14 @@ int main() {
     for(i=2;i<n;i++)
       {
         if(n&i==0)
-          printf("NO");
+          t=1
         else
-          printf("YES");
+          t=0;
       }
   }
+  if(t==1)
+    printf("NO");
+  else
+    printf("YES");
   return 0;
 }
