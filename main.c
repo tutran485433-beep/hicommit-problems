@@ -12,9 +12,11 @@ int main() {
   else
   {
     while(i<=a || i<=b)
-      if(a%i==0 && b%i==0)
-        ucln=i;
-      i++; 
+      {
+        if(a%i==0 && b%i==0)
+          ucln=i;
+        i++; 
+      }
   }
   printf("%d",ucln);
   return 0;
