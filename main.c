@@ -1,12 +1,13 @@
 #include <stdio.h>
 
 int main() {
-  int n,i,t=0;
+  int n,i;
   scanf("%d",&n);
   if(n<2)
     printf("NO");
   else
   {
+    t=0;
     for(i=2;i<n;i++)
       {
         if(n%i==0)
