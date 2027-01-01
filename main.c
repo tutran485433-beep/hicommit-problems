@@ -33,7 +33,7 @@ void printPrimes(int n)
           {
             if(first ==1)
             {
-              printf("%d ",i);
+              printf("%d",i);
               first =0;
             }
             else
