@@ -16,7 +16,7 @@ int max2(int a, int b);
 }
 int max3(int a, int b, int c)
 {
-  if(max2(a,b)>max2(b,c)
+  if(max2(a,b)>max2(b,c))
      return max2(a,b);
   else
     return max2(b,c);
