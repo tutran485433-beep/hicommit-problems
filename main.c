@@ -30,7 +30,7 @@ void printPrimes(int n)
       {
         if(isPrime(i)==1)
           {
-            printf("%d",i);
+            printf("%d ",i);
           }
       }
   }
