@@ -26,11 +26,20 @@ void printPrimes(int n)
     printf("0");
   else
   {
+    int first=1;
     for(i=2;i<=n;i++)
       {
         if(isPrime(i)==1)
           {
-            printf("%d ",i);
+            if(first ==1)
+            {
+              printf("%d ",i);
+              first =0;
+            }
+            else
+            {
+              printf(" %d",i);
+            }
           }
       }
   }
