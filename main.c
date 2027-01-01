@@ -12,7 +12,7 @@ int isPrime(int x)
   int i;
   for (i=2;i<x;i++)
     {
-      if(i%2==0)
+      if(x%2==0)
       {
         return 0;
       }
