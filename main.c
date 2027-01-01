@@ -7,7 +7,7 @@ int main() {
   printf("%d", max3(a,b,c));
   return 0;
 }
-int max2(int a, int b);
+int max2(int a, int b)
 {
   if(a>b)
     return a;
