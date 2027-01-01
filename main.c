@@ -16,7 +16,7 @@ int digitSum(int n)
     for(i=0;n>0;i++)
     {
       s=s+(n%10);
-      n/10;
+      n=n/10;
     }
   }
    return s; 
