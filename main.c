@@ -27,9 +27,11 @@ void printPrimes(int n)
   else
   {
     for(i=2;i<=n;i++)
-    if(isPrime(i)==1)
-    {
-      printf("%d ",i);
-    }
+      {
+        if(isPrime(i)==1)
+          {
+            printf("%d ",i);
+          }
+      }
   }
 }
