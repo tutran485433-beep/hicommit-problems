@@ -3,7 +3,7 @@ double average(int a,int b, int c);
 int main() {
   int a,b,c;
   scanf("%d %d %d",&a,&b,&c);
-  printf("%.1lf",average(a,b,c));
+  printf("%.2lf",average(a,b,c));
   return 0;
 }
 double average(int a, int b, int c)
