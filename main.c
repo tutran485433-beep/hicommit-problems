@@ -8,13 +8,13 @@ int main() {
   printf("%d %d %d",a,b,c);
   return 0;
 }
-void (int *a,int *b)
+void swap (int *a,int *b)
 {
   int temp=*a;
   *a=*b;
   *b=temp;   
 }
-void(int *a, int *b,int *c)
+void sort3(int *a, int *b,int *c)
 {
   if(*a>*b)
     swap(a,b);
